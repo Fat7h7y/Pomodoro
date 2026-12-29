@@ -1,0 +1,18 @@
+{
+  "name": "Pomodoro — Ahmed",
+  "short_name": "Pomodoro",
+  "description": "A focus timer with a winter rain bed and Quran recitations.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e0b0a",
+  "theme_color": "#0e0b0a",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
