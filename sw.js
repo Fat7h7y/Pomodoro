@@ -3,7 +3,7 @@
 /* GitHub Pages-safe shell cache. Scope is the directory containing this file,
    so a project page at /<repo>/ stays inside /<repo>/ rather than claiming /. */
 const CACHE_PREFIX = 'ahmed-study-timer-shell-';
-const CACHE_NAME = CACHE_PREFIX + '2026-12-29-v54-audio';
+const CACHE_NAME = CACHE_PREFIX + '2026-12-30-v60-final';
 const SCOPE_URL = new URL(self.registration.scope);
 
 function isInScope(url) {
