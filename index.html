@@ -167,8 +167,8 @@ select{font-size:13.5px;font-weight:500;color:var(--ink)}
   .sp-action:hover{background:rgba(255,255,255,.15)}
   .sp-status{font-size:11px; color:var(--ink-dim); letter-spacing:.04em; font-variant-numeric:tabular-nums}
   .sp-running,.sp-done{display:none}
-  .study-plan.active .sp-config,.study-plan.done .sp-config{display:none}
-  .study-plan.active .sp-running,.study-plan.done .sp-done{display:flex}
+  .study-plan.active .sp-config{display:none}
+  .study-plan.active .sp-running{display:flex}.study-plan.done .sp-done{display:none}
   .sp-done .sp-status{color:rgba(227,180,135,.9)}
   body.plan-active #skipBtn{opacity:.28; pointer-events:none}
   @media(max-height:620px){.study-plan{margin-top:0}.sp-config,.sp-running,.sp-done{padding:5px 9px}.sp-field input{height:28px}}
